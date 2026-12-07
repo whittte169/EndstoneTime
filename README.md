@@ -1,6 +1,6 @@
-# EndstoneKDR
+# EndstoneTime
 
-A lightweight player playtime plugin for Minecraft Bedrock Edition servers running [Endstone](https://github.com/EndstoneMC/endstone).
+A lightweight player's playtime plugin for Minecraft Bedrock Edition servers running [Endstone](https://github.com/EndstoneMC/endstone).
 
 ## Features
 
